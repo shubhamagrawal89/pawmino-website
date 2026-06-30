@@ -24,29 +24,29 @@ const Header = () => {
       data-testid="site-header"
       className={`sticky top-0 z-50 w-full transition-all duration-300 ${
         scrolled
-          ? "bg-[#FAF5EC]/85 backdrop-blur-xl border-b border-[#E8DFCB]/60"
+          ? "bg-[#FAF5EC]/90 backdrop-blur-xl border-b border-[#E8DFCB]/60"
           : "bg-transparent border-b border-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between h-24">
-        <Link to="/" data-testid="header-logo-link" className="flex items-center gap-2">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 flex items-center justify-between gap-4 h-24 md:h-28">
+        <Link to="/" data-testid="header-logo-link" className="flex items-center shrink-0">
           <img
             src={BRAND.logo}
             alt="Pawmino — premium pet accessories"
-            className="h-14 md:h-16 w-auto object-contain"
+            className="h-16 sm:h-20 md:h-24 w-auto object-contain"
             loading="eager"
             decoding="async"
           />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-1" aria-label="Primary">
+        <nav className="hidden lg:flex items-center gap-1 mx-auto" aria-label="Primary">
           {NAV.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               data-testid={`nav-link-${item.label.toLowerCase().replace(/\s+/g, "-")}`}
               className={({ isActive }) =>
-                `px-4 py-2 rounded-full text-sm font-medium transition-colors ${
+                `px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
                     ? "bg-[#1F3D2F] text-[#FAF5EC]"
                     : "text-[#1F3D2F]/80 hover:text-[#1F3D2F] hover:bg-[#E8DFCB]/50"
@@ -62,7 +62,7 @@ const Header = () => {
         <Link
           to="/products"
           data-testid="header-cta-shop"
-          className="hidden lg:inline-flex items-center gap-2 bg-[#1F3D2F] text-[#FAF5EC] hover:bg-[#1F3D2F]/90 px-5 py-2.5 rounded-full text-sm font-medium transition-colors"
+          className="hidden lg:inline-flex items-center gap-2 bg-[#1F3D2F] text-[#FAF5EC] hover:bg-[#1F3D2F]/90 px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-colors shrink-0"
         >
           Explore Products
         </Link>
@@ -73,7 +73,7 @@ const Header = () => {
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           data-testid="header-menu-toggle"
-          className="lg:hidden p-2 rounded-full hover:bg-[#E8DFCB]/60 transition-colors"
+          className="lg:hidden p-2 rounded-full hover:bg-[#E8DFCB]/60 transition-colors shrink-0"
         >
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>

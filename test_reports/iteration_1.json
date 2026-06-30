@@ -1,0 +1,28 @@
+{
+  "summary": "First-finish frontend smoke test for PAWMINO marketing site. Tested across desktop, tablet, and mobile viewports. All major flows render and navigate correctly. No backend required (frontend-only site).",
+  "tested_scope": ["frontend"],
+  "passed": [
+    "Homepage loads with hero 'Premium Pet Care, Designed with Love.'",
+    "Sticky header visible; nav links Home/Products/About/Why Pawmino/FAQs/Contact present",
+    "Mobile hamburger (data-testid='header-menu-toggle') visible at 390px; opens mobile-menu; mobile-nav links navigate correctly",
+    "Products page (/products) renders 3 products (steam-brush, slicker-brush, rolling-ball) with data-testid='product-card-{slug}' and product-card-link-{slug}",
+    "Category filter 'Pet Toys' correctly narrows the grid",
+    "Product detail /products/steam-brush renders Features, Benefits, How to Use sections",
+    "Unknown slug /products/unknown-xyz correctly redirects to /products",
+    "About page contains story copy 'Pawmino believes pet care should be simple...'",
+    "Why Pawmino, FAQs, Blog, Contact pages all render",
+    "FAQ accordion: 8 triggers visible on /faqs (verified via screenshot)",
+    "Blog list shows 6 article cards; clicking through to /blog/:slug renders article",
+    "Contact page shows pets.pawmino@gmail.com; form fields fillable; submit handler triggers without error",
+    "Marketplace badges present: Amazon, Flipkart, Blinkit, Swiggy",
+    "Footer shows pets.pawmino@gmail.com on dark background",
+    "No ecommerce elements found (no 'Add to Cart', 'Checkout', or price symbols)",
+    "No horizontal scroll at 1920x1080, 1366x768, 768x1024, 375x800"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "N/A (skipped per request)", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true,
+  "notes": "Two initial test-script false negatives were re-verified and confirmed as test issues, not app bugs: (1) hero headline split across spans counted as 1 partial match; (2) contact form selector caught header menu toggle's aria-expanded. App is functioning correctly."
+}

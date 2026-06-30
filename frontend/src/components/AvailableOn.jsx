@@ -38,7 +38,7 @@ const AvailableOn = () => {
           quality, easy returns and reliable delivery, every time.
         </p>
 
-        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-4xl mx-auto">
           {AVAILABLE_ON.map((m) => {
             const Mark = MARK_MAP[m.name];
             const isSoon = m.status === "soon";

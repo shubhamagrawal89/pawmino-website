@@ -44,8 +44,8 @@ const About = () => {
             actually look forward to.
           </p>
           <p>
-            We&apos;re proudly building Pawmino as a modern Indian D2C brand, partnering with trusted
-            marketplaces like Amazon and Flipkart to bring premium pet care within reach of every
+            We&apos;re proudly building Pawmino as a modern Indian D2C brand, partnering with Amazon
+            India to bring premium pet care within reach of every
             home that loves their pet a little extra.
           </p>
         </div>

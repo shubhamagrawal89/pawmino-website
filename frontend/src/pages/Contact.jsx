@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Instagram, Facebook, Youtube, MessageCircle, MapPin, Send } from "lucide-react";
+import { Mail, Instagram, Facebook, Youtube, MapPin, Send } from "lucide-react";
 import { toast } from "sonner";
 import { BRAND } from "@/data/site";
 
@@ -114,7 +114,6 @@ const Contact = () => {
                 <a aria-label="Instagram" href={BRAND.social.instagram} target="_blank" rel="noreferrer" data-testid="contact-social-instagram" className="p-3 rounded-full bg-[#FAF5EC] hover:bg-[#E07A3C] hover:text-white transition-colors"><Instagram size={18} /></a>
                 <a aria-label="Facebook" href={BRAND.social.facebook} target="_blank" rel="noreferrer" data-testid="contact-social-facebook" className="p-3 rounded-full bg-[#FAF5EC] hover:bg-[#E07A3C] hover:text-white transition-colors"><Facebook size={18} /></a>
                 <a aria-label="YouTube" href={BRAND.social.youtube} target="_blank" rel="noreferrer" data-testid="contact-social-youtube" className="p-3 rounded-full bg-[#FAF5EC] hover:bg-[#E07A3C] hover:text-white transition-colors"><Youtube size={18} /></a>
-                <a aria-label="WhatsApp" href={BRAND.social.whatsapp} target="_blank" rel="noreferrer" data-testid="contact-social-whatsapp" className="p-3 rounded-full bg-[#FAF5EC] hover:bg-[#E07A3C] hover:text-white transition-colors"><MessageCircle size={18} /></a>
               </div>
             </div>
             <div className="bg-white rounded-3xl overflow-hidden soft-shadow" data-testid="contact-map">

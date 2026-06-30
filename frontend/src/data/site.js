@@ -8,10 +8,9 @@ export const BRAND = {
   email: "pets.pawmino@gmail.com",
   logo: "https://customer-assets.emergentagent.com/job_3b5ce8b8-53e4-4f4b-96de-de643351eb19/artifacts/oizp3sw6_Pawmino%20Logo.png",
   social: {
-    instagram: "https://instagram.com/pawmino.in",
-    facebook: "https://facebook.com/pawmino.in",
+    instagram: "https://instagram.com/pawminoindia",
+    facebook: "https://www.facebook.com/search/top?q=Pawmino%20Pet%20Toys%20%26%20Accessories%20India",
     youtube: "https://youtube.com/@pawmino",
-    whatsapp: "https://wa.me/919999999999",
   },
   location: {
     address: "Axis Pennmark, Bengaluru, India",
@@ -21,11 +20,10 @@ export const BRAND = {
   },
 };
 
-// Brand-level marketplace storefronts (search URLs covering all Pawmino products).
-// Used by general "Shop on Amazon / Flipkart" CTAs in hero, CTA banners and footer.
+// Brand-level Amazon storefront (search URL covering all Pawmino products).
+// Used by general "Shop on Amazon" CTAs in hero, CTA banners and footer.
 export const MARKETPLACES = {
   amazon: "https://www.amazon.in/s?k=pawmino",
-  flipkart: "https://www.flipkart.com/search?q=pawmino",
 };
 
 export const NAV = [
@@ -136,7 +134,6 @@ export const PRODUCTS = [
     ],
     image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/banun1os_1.jpg",
     amazonUrl: "https://www.amazon.in/dp/B0GQQSH1XZ",
-    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+steam+brush",
   },
   {
     slug: "slicker-brush",
@@ -179,7 +176,6 @@ export const PRODUCTS = [
     ],
     image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/kbkxp16d_61a54sXTXeL._SL1436_.jpg",
     amazonUrl: "https://www.amazon.in/dp/B0GZWL66GK",
-    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+slicker+brush",
   },
   {
     slug: "rolling-ball",
@@ -222,7 +218,6 @@ export const PRODUCTS = [
     ],
     image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/n0gu9kw5_op1.jpg",
     amazonUrl: "https://www.amazon.in/PAWMINO-Rolling-Light-Silicone-Plastic/dp/B0GZVZ7W4C",
-    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+rolling+ball",
   },
   {
     slug: "play-groom-combo",
@@ -264,7 +259,6 @@ export const PRODUCTS = [
     ],
     image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/23sx3pzf_1.jpg",
     amazonUrl: "https://www.amazon.in/dp/B0H1RLD7JS",
-    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+play+groom+combo",
   },
   {
     slug: "smart-pet-care-combo",
@@ -306,7 +300,6 @@ export const PRODUCTS = [
     ],
     image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/ckz97hh1_1.jpg",
     amazonUrl: "https://www.amazon.in/dp/B0H1R9M8YL",
-    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+smart+pet+care+combo",
   },
 ];
 
@@ -423,7 +416,7 @@ export const GLOBAL_FAQS = [
   },
   {
     q: "Where can I buy Pawmino products?",
-    a: "Currently available on Amazon and Flipkart. Coming soon to Blinkit and Swiggy Instamart.",
+    a: "Pawmino products are exclusively available on Amazon India. We're also coming soon to Blinkit and Swiggy Instamart.",
   },
   {
     q: "Do you offer a warranty?",
@@ -431,13 +424,12 @@ export const GLOBAL_FAQS = [
   },
   {
     q: "How long does shipping take?",
-    a: "Shipping is handled directly by Amazon and Flipkart — please refer to their delivery estimates at checkout.",
+    a: "Shipping is handled directly by Amazon — please refer to their delivery estimates on the product page.",
   },
 ];
 
 export const AVAILABLE_ON = [
   { name: "Amazon", status: "live", url: MARKETPLACES.amazon },
-  { name: "Flipkart", status: "live", url: MARKETPLACES.flipkart },
   { name: "Blinkit", status: "soon", url: "#" },
   { name: "Swiggy Instamart", status: "soon", url: "#" },
 ];

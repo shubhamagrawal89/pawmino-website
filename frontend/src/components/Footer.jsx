@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
-import { Instagram, Facebook, Youtube, MessageCircle, Mail, ArrowUpRight } from "lucide-react";
+import { Instagram, Facebook, Youtube, Mail, ArrowUpRight } from "lucide-react";
 import { BRAND, NAV, MARKETPLACES } from "@/data/site";
-import { AmazonMark, FlipkartMark } from "@/components/BrandMarks";
+import { AmazonMark } from "@/components/BrandMarks";
 
 const Footer = () => {
   return (
@@ -60,27 +60,15 @@ const Footer = () => {
                 <ArrowUpRight size={14} className="opacity-0 group-hover:opacity-100 transition-opacity" />
               </a>
             </li>
-            <li>
-              <a
-                href={MARKETPLACES.flipkart}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="footer-shop-flipkart"
-                className="inline-flex items-center gap-2 text-[#FAF5EC]/85 hover:text-[#2874F0] transition-colors group"
-              >
-                <FlipkartMark size={18} /> Flipkart
-                <ArrowUpRight size={14} className="opacity-0 group-hover:opacity-100 transition-opacity" />
-              </a>
-            </li>
             <li className="text-[#FAF5EC]/45">Blinkit · Coming Soon</li>
             <li className="text-[#FAF5EC]/45">Swiggy Instamart · Coming Soon</li>
           </ul>
 
           <h4 className="text-sm uppercase tracking-[0.2em] text-[#FAF5EC]/60 mt-8 mb-4">Policies</h4>
           <ul className="space-y-2.5 text-[#FAF5EC]/85">
-            <li><a href="#" data-testid="footer-policy-privacy" className="hover:text-[#E07A3C] transition-colors">Privacy Policy</a></li>
-            <li><a href="#" data-testid="footer-policy-terms" className="hover:text-[#E07A3C] transition-colors">Terms</a></li>
-            <li><a href="#" data-testid="footer-policy-returns" className="hover:text-[#E07A3C] transition-colors">Returns</a></li>
+            <li><Link to="/privacy" data-testid="footer-policy-privacy" className="hover:text-[#E07A3C] transition-colors">Privacy Policy</Link></li>
+            <li><Link to="/terms" data-testid="footer-policy-terms" className="hover:text-[#E07A3C] transition-colors">Terms</Link></li>
+            <li><Link to="/returns" data-testid="footer-policy-returns" className="hover:text-[#E07A3C] transition-colors">Returns</Link></li>
           </ul>
         </div>
 
@@ -90,7 +78,6 @@ const Footer = () => {
             <a aria-label="Instagram" href={BRAND.social.instagram} target="_blank" rel="noreferrer" data-testid="footer-social-instagram" className="p-2.5 rounded-full bg-[#FAF5EC]/10 hover:bg-[#E07A3C] hover:text-white transition-colors"><Instagram size={18} /></a>
             <a aria-label="Facebook" href={BRAND.social.facebook} target="_blank" rel="noreferrer" data-testid="footer-social-facebook" className="p-2.5 rounded-full bg-[#FAF5EC]/10 hover:bg-[#E07A3C] hover:text-white transition-colors"><Facebook size={18} /></a>
             <a aria-label="YouTube" href={BRAND.social.youtube} target="_blank" rel="noreferrer" data-testid="footer-social-youtube" className="p-2.5 rounded-full bg-[#FAF5EC]/10 hover:bg-[#E07A3C] hover:text-white transition-colors"><Youtube size={18} /></a>
-            <a aria-label="WhatsApp" href={BRAND.social.whatsapp} target="_blank" rel="noreferrer" data-testid="footer-social-whatsapp" className="p-2.5 rounded-full bg-[#FAF5EC]/10 hover:bg-[#E07A3C] hover:text-white transition-colors"><MessageCircle size={18} /></a>
           </div>
         </div>
       </div>

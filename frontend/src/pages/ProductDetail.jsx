@@ -82,7 +82,6 @@ const ProductDetail = () => {
 
               <div className="mt-8 flex flex-wrap gap-3">
                 <MarketplaceButton name="Amazon" url={product.amazonUrl || MARKETPLACES.amazon} size="lg" testid="product-detail-amazon" label="Buy on Amazon" />
-                <MarketplaceButton name="Flipkart" url={product.flipkartUrl || MARKETPLACES.flipkart} size="lg" testid="product-detail-flipkart" label="Buy on Flipkart" />
               </div>
 
               <div className="mt-10 grid sm:grid-cols-2 gap-8">
@@ -193,7 +192,6 @@ const ProductDetail = () => {
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <MarketplaceButton name="Amazon" url={product.amazonUrl || MARKETPLACES.amazon} size="lg" testid="product-cta-amazon" label="Buy on Amazon" />
-              <MarketplaceButton name="Flipkart" url={product.flipkartUrl || MARKETPLACES.flipkart} size="lg" testid="product-cta-flipkart" label="Buy on Flipkart" />
             </div>
           </div>
 

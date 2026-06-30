@@ -61,18 +61,12 @@ const ProductCard = ({ product, index = 0 }) => {
           ))}
         </ul>
 
-        <div className="mt-auto pt-6 flex flex-wrap gap-2">
+        <div className="mt-auto pt-6 flex flex-wrap gap-2 items-center">
           <MarketplaceButton
             name="Amazon"
             url={product.amazonUrl || MARKETPLACES.amazon}
             size="sm"
             testid={`product-${product.slug}-amazon-btn`}
-          />
-          <MarketplaceButton
-            name="Flipkart"
-            url={product.flipkartUrl || MARKETPLACES.flipkart}
-            size="sm"
-            testid={`product-${product.slug}-flipkart-btn`}
           />
           <Link
             to={`/products/${product.slug}`}

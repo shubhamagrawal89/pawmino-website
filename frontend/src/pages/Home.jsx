@@ -62,7 +62,6 @@ const Home = () => {
                 Explore Products <ArrowRight size={18} />
               </Link>
               <MarketplaceButton name="Amazon" url={MARKETPLACES.amazon} size="lg" testid="hero-cta-amazon" label="Shop on Amazon" />
-              <MarketplaceButton name="Flipkart" url={MARKETPLACES.flipkart} size="lg" testid="hero-cta-flipkart" label="Shop on Flipkart" />
             </div>
 
             <div className="mt-12 flex items-center gap-6 text-sm text-[#1F3D2F]/60">
@@ -379,13 +378,15 @@ const Home = () => {
             Ready to spoil your pet?
           </h2>
           <p className="mt-5 text-[#FAF5EC]/75 max-w-xl mx-auto leading-relaxed">
-            Pawmino products are available on Amazon and Flipkart — with verified delivery, easy
-            returns, and the same premium care your pet deserves.
+            Pawmino products are exclusively available on Amazon India — with verified delivery,
+            trusted quality and the premium care your pet deserves.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             <MarketplaceButton name="Amazon" url={MARKETPLACES.amazon} size="lg" testid="cta-amazon" label="Shop on Amazon" />
-            <MarketplaceButton name="Flipkart" url={MARKETPLACES.flipkart} size="lg" testid="cta-flipkart" label="Shop on Flipkart" />
           </div>
+          <p className="mt-6 text-xs uppercase tracking-[0.22em] text-[#FAF5EC]/55">
+            Coming soon · Blinkit · Swiggy Instamart
+          </p>
         </div>
       </section>
     </div>

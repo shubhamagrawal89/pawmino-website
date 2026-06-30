@@ -54,6 +54,17 @@ World-class premium responsive website for pet accessories brand PAWMINO. Inspir
 - ✅ **sitemap.xml** with 18 URLs (all routes including new combo products) + **robots.txt**
 - ✅ Testing agent: 100% pass on iteration 3
 
+### Iteration 4 — Amazon-exclusive + policies + real handles
+- ✅ **Flipkart removed everywhere** (CTAs, product cards, product detail, AvailableOn, footer, meta tags, About copy) — Pawmino is now Amazon-exclusive
+- ✅ **WhatsApp icon removed** from footer + contact (no WhatsApp number)
+- ✅ **Real social handles**: Instagram `instagram.com/pawminoindia`, Facebook page search for "Pawmino Pet Toys & Accessories India", YouTube `@pawmino`
+- ✅ **3 generic policy pages** created (/privacy, /terms, /returns) with shared PolicyLayout; footer routes via React Router
+- ✅ Returns policy clearly directs customers to Amazon's return flow + manufacturer warranty support email
+- ✅ AvailableOn refined to 3-card grid (Amazon live + Blinkit/Swiggy coming soon)
+- ✅ Dead Flipkart code removed from `MarketplaceButton`, `AvailableOn`, `BrandMarks`
+- ✅ sitemap.xml updated with policy routes (21 URLs total)
+- ✅ Testing agent: 100% pass on iteration 4
+
 ## Backlog / Next Action Items (P0 → P2)
 - **P0:** Replace `#` placeholders in `/app/frontend/src/data/site.js` (`MARKETPLACES.amazon`, `MARKETPLACES.flipkart`) with real product listing URLs once available.
 - **P0:** Replace placeholder product images (paw-print frames) with real product shots once shoot is complete. Add to `PRODUCTS[i].image` and gallery thumbs in `ProductDetail.jsx`.

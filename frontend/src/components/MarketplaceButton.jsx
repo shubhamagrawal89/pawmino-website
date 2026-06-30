@@ -1,16 +1,13 @@
-import { AmazonMark, FlipkartMark, BlinkitMark, SwiggyMark } from "@/components/BrandMarks";
+import { AmazonMark, BlinkitMark, SwiggyMark } from "@/components/BrandMarks";
 
-// Marketplace branded buttons. Status: 'live' or 'soon'
 const MARKS = {
   Amazon: AmazonMark,
-  Flipkart: FlipkartMark,
   Blinkit: BlinkitMark,
   "Swiggy Instamart": SwiggyMark,
 };
 
 const STYLES = {
   Amazon: "bg-[#FF9900] hover:bg-[#e98c00] text-[#131A22]",
-  Flipkart: "bg-[#2874F0] hover:bg-[#1f63d3] text-white",
   Blinkit: "bg-[#F8CB46] hover:bg-[#f0c238] text-[#1F3D2F]",
   "Swiggy Instamart": "bg-[#FC8019] hover:bg-[#e8731a] text-white",
 };

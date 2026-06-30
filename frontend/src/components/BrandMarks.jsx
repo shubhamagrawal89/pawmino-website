@@ -27,28 +27,6 @@ export const AmazonMark = ({ size = 18, className = "" }) => (
   </svg>
 );
 
-export const FlipkartMark = ({ size = 18, className = "" }) => (
-  <svg
-    width={size}
-    height={size}
-    viewBox="0 0 32 32"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    aria-hidden="true"
-    className={className}
-  >
-    <rect width="32" height="32" rx="6" fill="#2874F0" />
-    <path
-      d="M13.8 8.3h-3.6c-.4 0-.7.3-.7.7v.7c0 .4.3.7.7.7h1.2v10.4c0 1.8-.8 2.2-2 2.2-.4 0-.7.3-.7.7v.9c0 .4.3.7.7.7 2.8 0 4.5-1 4.5-4.5V9c0-.4-.3-.7-.7-.7h.6z"
-      fill="#FBBC04"
-    />
-    <path
-      d="M22 11.5h-2.2V9.2c0-.5-.4-.9-.9-.9h-1c-.5 0-.9.4-.9.9v2.3h-1.4c-.5 0-.9.4-.9.9v.8c0 .5.4.9.9.9H17v6.2c0 1.5 1.2 2.7 2.7 2.7H22c.5 0 .9-.4.9-.9V21c0-.5-.4-.9-.9-.9h-1.4c-.4 0-.8-.3-.8-.8v-5.2H22c.5 0 .9-.4.9-.9v-.8c0-.5-.4-.9-.9-.9z"
-      fill="#FFFFFF"
-    />
-  </svg>
-);
-
 export const BlinkitMark = ({ size = 18, className = "" }) => (
   <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden="true" className={className}>
     <rect width="32" height="32" rx="6" fill="#F8CB46" />

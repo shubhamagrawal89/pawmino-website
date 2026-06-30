@@ -1,24 +1,21 @@
 import { AVAILABLE_ON } from "@/data/site";
-import { AmazonMark, FlipkartMark, BlinkitMark, SwiggyMark } from "@/components/BrandMarks";
+import { AmazonMark, BlinkitMark, SwiggyMark } from "@/components/BrandMarks";
 import { ArrowUpRight } from "lucide-react";
 
 const MARK_MAP = {
   Amazon: AmazonMark,
-  Flipkart: FlipkartMark,
   Blinkit: BlinkitMark,
   "Swiggy Instamart": SwiggyMark,
 };
 
 const BG_MAP = {
   Amazon: "bg-[#FFF6E5] hover:bg-[#FFEBC2]",
-  Flipkart: "bg-[#E7EFFD] hover:bg-[#D6E2FB]",
   Blinkit: "bg-[#FEF5D6] hover:bg-[#FCEDB7]",
   "Swiggy Instamart": "bg-[#FFEDDA] hover:bg-[#FFDFBA]",
 };
 
 const ACCENT_MAP = {
   Amazon: "text-[#FF9900]",
-  Flipkart: "text-[#2874F0]",
   Blinkit: "text-[#1F3D2F]",
   "Swiggy Instamart": "text-[#FC8019]",
 };

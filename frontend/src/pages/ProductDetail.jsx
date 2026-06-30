@@ -1,6 +1,5 @@
-import { useState } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
-import { ArrowLeft, Check, PawPrint, ZoomIn, ArrowRight } from "lucide-react";
+import { ArrowLeft, Check, PawPrint, ArrowRight } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import MarketplaceButton from "@/components/MarketplaceButton";
 import ProductCard from "@/components/ProductCard";

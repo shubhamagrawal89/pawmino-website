@@ -1,5 +1,4 @@
 import { Sparkles, ShieldCheck, PawPrint, Feather, HeartHandshake, Award, Recycle, ThumbsUp } from "lucide-react";
-import AvailableOn from "@/components/AvailableOn";
 import { WHY_PAWMINO } from "@/data/site";
 
 const iconMap = { Sparkles, ShieldCheck, PawPrint, Feather, HeartHandshake };
@@ -59,7 +58,6 @@ const WhyPawmino = () => {
         </div>
       </section>
 
-      <AvailableOn />
     </div>
   );
 };

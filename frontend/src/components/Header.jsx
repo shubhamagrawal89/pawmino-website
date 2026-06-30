@@ -28,12 +28,12 @@ const Header = () => {
           : "bg-transparent border-b border-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between h-20">
+      <div className="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between h-24">
         <Link to="/" data-testid="header-logo-link" className="flex items-center gap-2">
           <img
             src={BRAND.logo}
             alt="Pawmino — premium pet accessories"
-            className="h-10 md:h-11 w-auto object-contain"
+            className="h-14 md:h-16 w-auto object-contain"
             loading="eager"
             decoding="async"
           />

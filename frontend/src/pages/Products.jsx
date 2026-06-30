@@ -1,6 +1,5 @@
 import { useState } from "react";
 import ProductCard from "@/components/ProductCard";
-import AvailableOn from "@/components/AvailableOn";
 import { PRODUCTS, CATEGORIES } from "@/data/site";
 
 const Products = () => {
@@ -58,7 +57,7 @@ const Products = () => {
       </section>
 
       <div className="bg-[#F3EBD8]/40">
-        <AvailableOn />
+        {/* AvailableOn removed — Amazon-exclusive brand */}
       </div>
     </div>
   );

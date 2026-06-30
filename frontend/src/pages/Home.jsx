@@ -262,10 +262,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* AVAILABLE ON */}
-      <div className="bg-[#F3EBD8]/40">
-        <AvailableOn />
-      </div>
+      {/* AVAILABLE ON section removed per brand request — Pawmino is Amazon-exclusive */}
 
       {/* REVIEWS */}
       <section data-testid="reviews-section" className="py-24 md:py-32 px-6 md:px-12">

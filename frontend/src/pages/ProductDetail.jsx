@@ -30,7 +30,6 @@ const GalleryFrame = ({ product, label, isThumb = false }) => (
 const ProductDetail = () => {
   const { slug } = useParams();
   const product = PRODUCTS.find((p) => p.slug === slug);
-  const [zoom, setZoom] = useState(false);
 
   if (!product) return <Navigate to="/products" replace />;
 
@@ -49,24 +48,10 @@ const ProductDetail = () => {
           </Link>
 
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
-            {/* Gallery */}
+            {/* Gallery — single hero product image */}
             <div>
-              <div
-                className={`relative cursor-zoom-in transition-transform duration-500 ${zoom ? "scale-[1.03]" : ""}`}
-                onClick={() => setZoom((v) => !v)}
-                data-testid="product-detail-gallery-main"
-              >
+              <div className="relative" data-testid="product-detail-gallery-main">
                 <GalleryFrame product={product} label={`${product.name} — main`} />
-                <span className="absolute top-4 right-4 bg-white/90 backdrop-blur rounded-full p-2 text-[#1F3D2F]">
-                  <ZoomIn size={16} />
-                </span>
-              </div>
-              <div className="mt-4 grid grid-cols-4 gap-3">
-                {[1, 2, 3, 4].map((i) => (
-                  <div key={i} data-testid={`product-detail-thumb-${i}`} className="rounded-2xl overflow-hidden cursor-pointer">
-                    <GalleryFrame product={product} label={`view ${i}`} isThumb />
-                  </div>
-                ))}
               </div>
             </div>
 

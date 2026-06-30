@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Leaf, Heart, Sparkles } from "lucide-react";
-import AvailableOn from "@/components/AvailableOn";
 
 const About = () => {
   return (
@@ -77,8 +76,6 @@ const About = () => {
           </div>
         </div>
       </section>
-
-      <AvailableOn />
 
       <section className="px-6 md:px-12 pb-24">
         <div className="max-w-7xl mx-auto bg-[#1F3D2F] text-[#FAF5EC] rounded-[2.5rem] px-8 md:px-16 py-16 text-center">

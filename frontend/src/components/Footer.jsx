@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Instagram, Facebook, Youtube, Mail, ArrowUpRight } from "lucide-react";
+import { Instagram, Facebook, Mail, ArrowUpRight } from "lucide-react";
 import { BRAND, NAV, MARKETPLACES } from "@/data/site";
 import { AmazonMark } from "@/components/BrandMarks";
 
@@ -37,11 +37,6 @@ const Footer = () => {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link to="/blog" data-testid="footer-link-blog" className="text-[#FAF5EC]/85 hover:text-[#E07A3C] transition-colors">
-                Blog
-              </Link>
-            </li>
           </ul>
         </div>
 
@@ -60,8 +55,6 @@ const Footer = () => {
                 <ArrowUpRight size={14} className="opacity-0 group-hover:opacity-100 transition-opacity" />
               </a>
             </li>
-            <li className="text-[#FAF5EC]/45">Blinkit · Coming Soon</li>
-            <li className="text-[#FAF5EC]/45">Swiggy Instamart · Coming Soon</li>
           </ul>
 
           <h4 className="text-sm uppercase tracking-[0.2em] text-[#FAF5EC]/60 mt-8 mb-4">Policies</h4>
@@ -77,7 +70,6 @@ const Footer = () => {
           <div className="flex flex-wrap gap-3">
             <a aria-label="Instagram" href={BRAND.social.instagram} target="_blank" rel="noreferrer" data-testid="footer-social-instagram" className="p-2.5 rounded-full bg-[#FAF5EC]/10 hover:bg-[#E07A3C] hover:text-white transition-colors"><Instagram size={18} /></a>
             <a aria-label="Facebook" href={BRAND.social.facebook} target="_blank" rel="noreferrer" data-testid="footer-social-facebook" className="p-2.5 rounded-full bg-[#FAF5EC]/10 hover:bg-[#E07A3C] hover:text-white transition-colors"><Facebook size={18} /></a>
-            <a aria-label="YouTube" href={BRAND.social.youtube} target="_blank" rel="noreferrer" data-testid="footer-social-youtube" className="p-2.5 rounded-full bg-[#FAF5EC]/10 hover:bg-[#E07A3C] hover:text-white transition-colors"><Youtube size={18} /></a>
           </div>
         </div>
       </div>

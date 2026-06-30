@@ -356,15 +356,6 @@ const Home = () => {
               </AccordionItem>
             ))}
           </Accordion>
-          <div className="mt-10 text-center">
-            <Link
-              to="/faqs"
-              data-testid="home-faq-view-all"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#1F3D2F]/20 hover:bg-[#1F3D2F] hover:text-[#FAF5EC] text-[#1F3D2F] transition-colors text-sm font-medium"
-            >
-              All FAQs <ArrowRight size={16} />
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -381,9 +372,6 @@ const Home = () => {
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             <MarketplaceButton name="Amazon" url={MARKETPLACES.amazon} size="lg" testid="cta-amazon" label="Shop on Amazon" />
           </div>
-          <p className="mt-6 text-xs uppercase tracking-[0.22em] text-[#FAF5EC]/55">
-            Coming soon · Blinkit · Swiggy Instamart
-          </p>
         </div>
       </section>
     </div>

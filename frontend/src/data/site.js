@@ -10,7 +10,6 @@ export const BRAND = {
   social: {
     instagram: "https://instagram.com/pawminoindia",
     facebook: "https://www.facebook.com/profile.php?id=61591475180305",
-    youtube: "https://youtube.com/@pawmino",
   },
   location: {
     address: "Axis Pennmark, Bengaluru, India",
@@ -30,8 +29,6 @@ export const NAV = [
   { label: "Home", to: "/" },
   { label: "Products", to: "/products" },
   { label: "About", to: "/about" },
-  { label: "Why Pawmino", to: "/why-pawmino" },
-  { label: "FAQs", to: "/faqs" },
   { label: "Contact", to: "/contact" },
 ];
 
@@ -539,7 +536,7 @@ export const GLOBAL_FAQS = [
   },
   {
     q: "Where can I buy Pawmino products?",
-    a: "Pawmino products are exclusively available on Amazon India. We're also coming soon to Blinkit and Swiggy Instamart.",
+    a: "Pawmino products are exclusively available on Amazon India.",
   },
   {
     q: "Do you offer a warranty?",

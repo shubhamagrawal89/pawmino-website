@@ -64,13 +64,13 @@ const ProductCard = ({ product, index = 0 }) => {
         <div className="mt-auto pt-6 flex flex-wrap gap-2">
           <MarketplaceButton
             name="Amazon"
-            url={MARKETPLACES.amazon}
+            url={product.amazonUrl || MARKETPLACES.amazon}
             size="sm"
             testid={`product-${product.slug}-amazon-btn`}
           />
           <MarketplaceButton
             name="Flipkart"
-            url={MARKETPLACES.flipkart}
+            url={product.flipkartUrl || MARKETPLACES.flipkart}
             size="sm"
             testid={`product-${product.slug}-flipkart-btn`}
           />

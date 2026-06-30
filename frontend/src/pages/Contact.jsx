@@ -120,11 +120,29 @@ const Contact = () => {
             <div className="bg-white rounded-3xl overflow-hidden soft-shadow" data-testid="contact-map">
               <div className="p-6 flex items-center gap-3">
                 <MapPin size={18} className="text-[#E07A3C]" />
-                <p className="text-sm text-[#1F3D2F]">Pawmino HQ · India</p>
+                <div className="flex-1">
+                  <p className="text-sm font-medium text-[#1F3D2F]">Pawmino HQ</p>
+                  <p className="text-xs text-[#1F3D2F]/60">{BRAND.location.address}</p>
+                </div>
+                <a
+                  href={BRAND.location.mapsShareUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="contact-map-open"
+                  className="text-xs font-medium text-[#E07A3C] hover:text-[#1F3D2F] transition-colors"
+                >
+                  Open ↗
+                </a>
               </div>
-              <div className="aspect-[16/9] bg-[#E8DFCB] flex items-center justify-center text-[#1F3D2F]/40 text-sm">
-                Google Maps · pawmino.in
-              </div>
+              <iframe
+                src={BRAND.location.mapsEmbedUrl}
+                title="Pawmino HQ on Google Maps"
+                width="100%"
+                height="220"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="w-full block border-0"
+              />
             </div>
           </aside>
         </div>

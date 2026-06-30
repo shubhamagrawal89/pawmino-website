@@ -1,0 +1,44 @@
+{
+  "summary": "Iteration 3 (content + assets pass) frontend-only verification for Pawmino. All 12 review items validated against https://paw-luxury-1.preview.emergentagent.com. Real product images load from customer-assets.emergentagent.com on home hero (Steam Brush, Slicker Brush, Rolling Ball) and all 5 product cards (steam-brush, slicker-brush, rolling-ball, play-groom-combo, smart-pet-care-combo). Products page now has 4 filter buttons (All / Pet Grooming / Pet Toys / Pet Care Combos) with correct data-testids; 'Pet Care Combos' filter narrows to exactly the 2 combo products. Per-product Amazon URLs match spec exactly and open in new tab. Two new product detail pages render fully (title, gallery image, longDesc, features, benefits, suitableFor, howToUse, Specifications dl, FAQs, dedicated Amazon/Flipkart CTAs and Related Products). Hero & CTA-banner brand CTAs point to brand search URLs (amazon.in/s?k=pawmino, flipkart.com/search?q=pawmino). Contact page renders a real Google Maps iframe (src=google.com/maps?q=12.9100625,77.5959764...&output=embed), 'Axis Pennmark, Bengaluru, India' address visible, 'Open ↗' link goes to https://maps.app.goo.gl/uywR2EWSc2dir9zB9. /sitemap.xml returns HTTP 200 as application/xml with 18 <loc> entries including both new combo products. /robots.txt returns HTTP 200 and references the Pawmino sitemap. No e-commerce regressions across 8 scanned pages (no 'Add to Cart', no 'Checkout', no ₹/$/Rs. price symbols). 13 representative routes load successfully.",
+  "tested_scope": ["frontend"],
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "passed": [
+    "Home hero: 3 real Pawmino product images load (Steam Brush ~1500w, Slicker Brush ~1374w, Rolling Ball ~1500w) from customer-assets.emergentagent.com, all complete=true",
+    "Products page renders all 5 cards: product-card-steam-brush, product-card-slicker-brush, product-card-rolling-ball, product-card-play-groom-combo, product-card-smart-pet-care-combo — each with real image (no paw-print placeholder)",
+    "Filter buttons present with correct data-testid: filter-all, filter-pet-grooming, filter-pet-toys, filter-pet-care-combos",
+    "Clicking 'Pet Care Combos' filter narrows the grid to exactly play-groom-combo + smart-pet-care-combo",
+    "Per-product Amazon URLs (target=_blank) all match spec: steam-brush→B0GQQSH1XZ, slicker-brush→B0GZWL66GK, rolling-ball→PAWMINO-Rolling-Light-Silicone-Plastic/dp/B0GZVZ7W4C, play-groom-combo→B0H1RLD7JS, smart-pet-care-combo→B0H1R9M8YL",
+    "/products/play-groom-combo: H1 'Play & Groom Combo', specs dl present (6 rows), 2 FAQs, related-products section with 3 other product cards, product-cta-amazon points to B0H1RLD7JS",
+    "/products/smart-pet-care-combo: H1 'Smart Pet Care Combo', specs present, 2 FAQs, related-products present, product-cta-amazon points to B0H1R9M8YL",
+    "hero-cta-amazon + cta-amazon href = https://www.amazon.in/s?k=pawmino (brand search)",
+    "hero-cta-flipkart + cta-flipkart href = https://www.flipkart.com/search?q=pawmino (brand search)",
+    "Contact page: data-testid='contact-map' contains <iframe src='https://www.google.com/maps?q=12.9100625,77.5959764&hl=en&z=15&output=embed'>; address 'Axis Pennmark, Bengaluru, India' visible; contact-map-open href = https://maps.app.goo.gl/uywR2EWSc2dir9zB9",
+    "GET /sitemap.xml → 200 application/xml, 18 <loc> entries, contains /products/play-groom-combo and /products/smart-pet-care-combo",
+    "GET /robots.txt → 200, references Sitemap: https://pawmino.in/sitemap.xml",
+    "No e-commerce regressions on 8 scanned pages (no Add to Cart, no Checkout, no ₹/$/Rs. currency)",
+    "13 representative routes load with valid headings (home, products, about, why-pawmino, faqs, contact, blog, all 5 product detail pages, blog detail page)"
+  ],
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "ProductDetail Related Products: with 5 products in catalogue, the existing PRODUCTS.filter(p=>p.slug!==current).slice(0,3) now renders 3 related cards (up from 2 in iteration 2). Confirm the desired count (2 vs 3 vs 4) — copy is fine either way; just a heads-up that the related grid layout may want tuning if you intend a strict pair.",
+    "ProductCard exposes both 'product-card-{slug}' (article root) and 'product-card-link-{slug}' (inner Link). When querying with prefix selectors anywhere in code or future tests, be sure to filter out the 'product-card-link-' subset to avoid 2× over-counting.",
+    "robots.txt is being served via Cloudflare-managed content (prepends a Content-Signal preamble and adds explicit Disallow entries for AmazonBot, GPTBot, ClaudeBot, CCBot, Google-Extended, etc.). Your '/robots.txt' authored at /app/frontend/public/robots.txt is still being served and the Sitemap directive is present, but the response is being augmented by Cloudflare. Not a bug — just note that Pawmino's static file is not the only source of truth in the response. This may surprise SEO testers.",
+    "Sitemap URLs hardcode the production host pawmino.in (not the preview host). Correct for production, but the preview crawler won't actually find live pages at those URLs.",
+    "Per-product Flipkart URLs are search-only (no PDP). Acceptable per the brief but worth a future content task once Flipkart listings exist.",
+    "play-groom-combo product card image natural width is 403px (lower-resolution than the other product images which are 640–1500px) — may look soft on retina displays. Consider uploading a higher-resolution asset."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A (skipped per request)", "frontend": "100%"},
+  "test_credentials": "N/A (no auth)",
+  "seed_data_creation": "None",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iteration 3 content/assets pass fully verified at 100%. Sitemap + robots.txt + Google Maps iframe + all 5 product Amazon URLs validated against the public preview URL. Note: robots.txt response is augmented by Cloudflare with a Content-Signal preamble (prepends large header before the project's own robots.txt). Filter testids on /products are kebab-cased from category names: filter-pet-care-combos (note plural 'combos'). ProductCard duplicates data-testid prefix (article + inner link) — filter accordingly.",
+  "rca of the issue": "No bugs to RCA — all 12 review items passed."
+}

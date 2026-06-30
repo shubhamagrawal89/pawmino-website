@@ -13,12 +13,19 @@ export const BRAND = {
     youtube: "https://youtube.com/@pawmino",
     whatsapp: "https://wa.me/919999999999",
   },
+  location: {
+    address: "Axis Pennmark, Bengaluru, India",
+    mapsShareUrl: "https://maps.app.goo.gl/uywR2EWSc2dir9zB9",
+    mapsEmbedUrl:
+      "https://www.google.com/maps?q=12.9100625,77.5959764&hl=en&z=15&output=embed",
+  },
 };
 
-// Marketplace links — update with real URLs when available.
+// Brand-level marketplace storefronts (search URLs covering all Pawmino products).
+// Used by general "Shop on Amazon / Flipkart" CTAs in hero, CTA banners and footer.
 export const MARKETPLACES = {
-  amazon: "#amazon-listing",
-  flipkart: "#flipkart-listing",
+  amazon: "https://www.amazon.in/s?k=pawmino",
+  flipkart: "https://www.flipkart.com/search?q=pawmino",
 };
 
 export const NAV = [
@@ -76,6 +83,12 @@ export const CATEGORIES = [
     blurb: "Play that stimulates and soothes.",
     image: "https://images.unsplash.com/photo-1549297161-14f79605a74c?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600",
   },
+  {
+    slug: "combos",
+    name: "Pet Care Combos",
+    blurb: "Smart bundles for play & grooming.",
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/23sx3pzf_1.jpg",
+  },
 ];
 
 export const PRODUCTS = [
@@ -121,7 +134,9 @@ export const PRODUCTS = [
       { q: "Can dogs use it?", a: "Yes, from small breeds to large double-coated dogs." },
       { q: "How do I clean it?", a: "Empty the water tank, detach the bristle bed and rinse under lukewarm water." },
     ],
-    image: null,
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/banun1os_1.jpg",
+    amazonUrl: "https://www.amazon.in/dp/B0GQQSH1XZ",
+    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+steam+brush",
   },
   {
     slug: "slicker-brush",
@@ -162,7 +177,9 @@ export const PRODUCTS = [
       { q: "Will it hurt my pet?", a: "No — the pin tips are softened to prevent scratching." },
       { q: "How often should I use it?", a: "2–3 times a week for medium coats, daily for long coats during shedding." },
     ],
-    image: null,
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/kbkxp16d_61a54sXTXeL._SL1436_.jpg",
+    amazonUrl: "https://www.amazon.in/dp/B0GZWL66GK",
+    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+slicker+brush",
   },
   {
     slug: "rolling-ball",
@@ -171,13 +188,13 @@ export const PRODUCTS = [
     shortDesc:
       "A smart, self-rolling motion ball that keeps indoor pets curious, active and entertained.",
     longDesc:
-      "The Interactive Rolling Ball uses gentle motion sensors and unpredictable movement patterns to mimic real prey — keeping cats and small dogs mentally and physically engaged, even when you're not home.",
+      "The Interactive Rolling Ball uses gentle motion sensors and unpredictable movement patterns to mimic real prey — keeping cats and small dogs mentally and physically engaged, even when you're not home. Comes with a soft rope for added play modes.",
     features: [
       "Smart motion sensors",
       "Auto on/off after inactivity",
       "USB-C rechargeable",
       "Soft scratch-free shell",
-      "Quiet motor",
+      "Quiet motor with rope add-on",
     ],
     benefits: [
       "Beats indoor boredom",
@@ -203,7 +220,93 @@ export const PRODUCTS = [
       { q: "Is it loud?", a: "The motor is whisper-quiet — perfect for noise-sensitive pets." },
       { q: "Will it scratch my floor?", a: "No, the shell is soft-finish and floor-safe." },
     ],
-    image: null,
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/n0gu9kw5_op1.jpg",
+    amazonUrl: "https://www.amazon.in/PAWMINO-Rolling-Light-Silicone-Plastic/dp/B0GZVZ7W4C",
+    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+rolling+ball",
+  },
+  {
+    slug: "play-groom-combo",
+    name: "Play & Groom Combo",
+    category: "Pet Care Combos",
+    shortDesc:
+      "Smart play meets easy deshedding — the Rolling Ball paired with a soft grooming glove.",
+    longDesc:
+      "A thoughtful bundle for pet parents who want it all — the Pawmino Interactive Rolling Ball for stimulating play, plus a soft deshedding glove for gentle, hands-on grooming. One box. Two everyday rituals.",
+    features: [
+      "Interactive Rolling Ball included",
+      "Soft deshedding glove",
+      "All-in-one play + grooming bundle",
+      "Pet-safe materials",
+      "Great gift for new pet parents",
+    ],
+    benefits: [
+      "Two essentials, one premium box",
+      "Saves over buying separately",
+      "Perfect for first-time pet parents",
+      "Gift-ready packaging",
+    ],
+    howToUse: [
+      "Use the Rolling Ball for daily play sessions.",
+      "Slip on the grooming glove and stroke along the coat to collect loose fur.",
+      "Peel off the collected hair after each session.",
+    ],
+    suitableFor: "Cats and dogs of all breeds.",
+    specs: [
+      { label: "Includes", value: "Rolling Ball + Grooming Glove" },
+      { label: "Glove material", value: "Soft silicone tips on stretch fabric" },
+      { label: "Ball power", value: "USB-C rechargeable" },
+      { label: "Glove fit", value: "One-size, ambidextrous" },
+      { label: "In the box", value: "Rolling Ball, USB-C cable, Grooming Glove, manual" },
+    ],
+    faqs: [
+      { q: "Is the glove machine-washable?", a: "Yes — hand-wash recommended for longest life." },
+      { q: "Will the ball work with cats and dogs?", a: "Yes — both adapt to the motion patterns quickly." },
+    ],
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/23sx3pzf_1.jpg",
+    amazonUrl: "https://www.amazon.in/dp/B0H1RLD7JS",
+    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+play+groom+combo",
+  },
+  {
+    slug: "smart-pet-care-combo",
+    name: "Smart Pet Care Combo",
+    category: "Pet Care Combos",
+    shortDesc:
+      "Groom & Play set — a soft silicone grooming pad paired with the Interactive Rolling Ball.",
+    longDesc:
+      "Built for everyday pet rituals — the Smart Pet Care Combo brings together a soft silicone grooming pad and the Pawmino Interactive Rolling Ball. Two thoughtful tools that make grooming gentler and playtime smarter.",
+    features: [
+      "Silicone grooming & bath pad",
+      "Interactive Rolling Ball included",
+      "Skin-friendly bristles",
+      "USB-C rechargeable ball",
+      "Gift-ready bundle",
+    ],
+    benefits: [
+      "Easy grooming + stimulating play",
+      "Better value than buying separately",
+      "Soft on skin, fun for pets",
+      "Compact, travel-friendly",
+    ],
+    howToUse: [
+      "Use the silicone pad with shampoo for bath time or dry for daily massage and deshedding.",
+      "Rinse the pad after use.",
+      "Use the Rolling Ball for active playtime sessions.",
+    ],
+    suitableFor: "Cats and small to medium dogs.",
+    specs: [
+      { label: "Includes", value: "Silicone Grooming Pad + Rolling Ball" },
+      { label: "Pad material", value: "Food-grade silicone bristles" },
+      { label: "Ball power", value: "USB-C rechargeable" },
+      { label: "Pad cleaning", value: "Rinse with water" },
+      { label: "In the box", value: "Silicone Pad, Rolling Ball, USB-C cable, manual" },
+    ],
+    faqs: [
+      { q: "Can I use the pad with shampoo?", a: "Yes — it works beautifully as a bath-time massage pad." },
+      { q: "Is the ball safe for unsupervised play?", a: "Yes, but supervise the first few sessions to make sure your pet enjoys it." },
+    ],
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/ckz97hh1_1.jpg",
+    amazonUrl: "https://www.amazon.in/dp/B0H1R9M8YL",
+    flipkartUrl: "https://www.flipkart.com/search?q=pawmino+smart+pet+care+combo",
   },
 ];
 

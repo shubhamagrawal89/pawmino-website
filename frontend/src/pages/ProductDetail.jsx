@@ -81,8 +81,8 @@ const ProductDetail = () => {
               <p className="mt-5 text-lg text-[#1F3D2F]/75 leading-relaxed">{product.longDesc}</p>
 
               <div className="mt-8 flex flex-wrap gap-3">
-                <MarketplaceButton name="Amazon" url={MARKETPLACES.amazon} size="lg" testid="product-detail-amazon" label="Buy on Amazon" />
-                <MarketplaceButton name="Flipkart" url={MARKETPLACES.flipkart} size="lg" testid="product-detail-flipkart" label="Buy on Flipkart" />
+                <MarketplaceButton name="Amazon" url={product.amazonUrl || MARKETPLACES.amazon} size="lg" testid="product-detail-amazon" label="Buy on Amazon" />
+                <MarketplaceButton name="Flipkart" url={product.flipkartUrl || MARKETPLACES.flipkart} size="lg" testid="product-detail-flipkart" label="Buy on Flipkart" />
               </div>
 
               <div className="mt-10 grid sm:grid-cols-2 gap-8">
@@ -192,8 +192,8 @@ const ProductDetail = () => {
               Trusted delivery, verified quality and easy returns — through India&apos;s favourite marketplaces.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <MarketplaceButton name="Amazon" url={MARKETPLACES.amazon} size="lg" testid="product-cta-amazon" label="Buy on Amazon" />
-              <MarketplaceButton name="Flipkart" url={MARKETPLACES.flipkart} size="lg" testid="product-cta-flipkart" label="Buy on Flipkart" />
+              <MarketplaceButton name="Amazon" url={product.amazonUrl || MARKETPLACES.amazon} size="lg" testid="product-cta-amazon" label="Buy on Amazon" />
+              <MarketplaceButton name="Flipkart" url={product.flipkartUrl || MARKETPLACES.flipkart} size="lg" testid="product-cta-flipkart" label="Buy on Flipkart" />
             </div>
           </div>
 

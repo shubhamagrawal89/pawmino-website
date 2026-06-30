@@ -301,6 +301,129 @@ export const PRODUCTS = [
     image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/ckz97hh1_1.jpg",
     amazonUrl: "https://www.amazon.in/dp/B0H1R9M8YL",
   },
+  {
+    slug: "grooming-glove-steam-combo",
+    name: "Grooming Glove & Steam Brush Combo",
+    category: "Pet Care Combos",
+    shortDesc:
+      "A 2-in-1 grooming set — the Pawmino Steam Brush paired with a soft silicone deshedding glove.",
+    longDesc:
+      "Built for everyday grooming rituals — the Pawmino Steam Brush gently lifts loose fur and conditions the coat, while the blue silicone deshedding glove makes hands-on grooming feel effortless and bonding. Perfect for daily care of both dogs and cats.",
+    features: [
+      "Pawmino Steam Brush with USB-C cable",
+      "Soft silicone deshedding glove",
+      "2-in-1 grooming + deshedding",
+      "Pet-safe, skin-friendly materials",
+      "Gift-ready premium packaging",
+    ],
+    benefits: [
+      "Steam clean + easy deshedding in one box",
+      "Saves over buying separately",
+      "Great gift for new pet parents",
+      "Bonding hands-on grooming experience",
+    ],
+    howToUse: [
+      "Fill the Steam Brush tank and glide along the coat to gently lift loose fur.",
+      "Slip on the silicone glove and stroke along the body to collect remaining hair.",
+      "Peel off the collected fur after each session and wipe both tools clean.",
+    ],
+    suitableFor: "Cats and dogs of all breeds.",
+    specs: [
+      { label: "Includes", value: "Steam Brush + Deshedding Glove" },
+      { label: "Steam brush power", value: "USB-C, 5V / 1A" },
+      { label: "Glove material", value: "Soft silicone tips on stretch fabric" },
+      { label: "Glove fit", value: "One-size, ambidextrous" },
+      { label: "In the box", value: "Steam Brush, USB-C charging cable, Blue Grooming Glove, manual" },
+    ],
+    faqs: [
+      { q: "Is the glove machine-washable?", a: "Hand-wash recommended for the longest life of the silicone tips." },
+      { q: "Can I use the steam brush every day?", a: "Yes — daily short sessions work beautifully for most coats." },
+    ],
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/21fmg379_1.jpg",
+    amazonUrl: "https://www.amazon.in/dp/B0H1QTMQLS",
+  },
+  {
+    slug: "rolling-ball-steam-brush-combo",
+    name: "Rolling Ball & Steam Brush Combo",
+    category: "Pet Care Combos",
+    shortDesc:
+      "Indoor play meets premium grooming — the Auto-Rolling Ball with tail paired with the Pawmino Steam Brush.",
+    longDesc:
+      "An everything-they-need set for indoor pets — the Auto-Rolling Ball with soft tail keeps cats and small dogs entertained for hours, while the Pawmino Steam Brush turns daily grooming into a quiet, soothing ritual.",
+    features: [
+      "Auto-rolling motion ball with soft rope tail",
+      "Pawmino Steam Brush with USB-C cable",
+      "Indoor play + premium grooming bundle",
+      "USB-C rechargeable",
+      "Whisper-quiet motor",
+    ],
+    benefits: [
+      "Beats boredom for indoor pets",
+      "Daily grooming made effortless",
+      "Saves over buying separately",
+      "Gift-ready premium packaging",
+    ],
+    howToUse: [
+      "Charge both products fully before first use.",
+      "Use the Steam Brush for daily grooming — short, gentle strokes along the coat.",
+      "Switch on the Rolling Ball during play time and let your pet chase and pounce.",
+    ],
+    suitableFor: "Cats and small to medium dogs.",
+    specs: [
+      { label: "Includes", value: "Auto-Rolling Ball + Steam Brush" },
+      { label: "Power", value: "USB-C rechargeable (both)" },
+      { label: "Ball features", value: "Auto-pause, soft rope tail, scratch-free shell" },
+      { label: "Steam tank", value: "30 ml" },
+      { label: "In the box", value: "Steam Brush, Rolling Ball, USB-C cables, manual" },
+    ],
+    faqs: [
+      { q: "Will the ball scratch my floor?", a: "No — the shell is soft-finish and floor-safe." },
+      { q: "Is the steam brush safe for cats?", a: "Yes — the mist is gentle and warm, never hot, and the bristles are skin-friendly." },
+    ],
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/dnvafyd6_121.jpg",
+    amazonUrl: "https://www.amazon.in/dp/B0H1R2FR2M",
+  },
+  {
+    slug: "pet-bathing-brush",
+    name: "Pet Bathing Brush",
+    category: "Pet Grooming",
+    shortDesc:
+      "A 2-in-1 silicone bath brush with built-in shampoo dispenser for gentle bath time and daily massage.",
+    longDesc:
+      "Bath time, reimagined. The Pawmino Pet Bathing Brush combines a soft silicone scrub head with a built-in shampoo dispenser, making baths quicker, less stressful and surprisingly enjoyable — for both pet and parent.",
+    features: [
+      "Built-in shampoo / soap dispenser",
+      "Soft silicone bristles",
+      "Doubles as a daily massage brush",
+      "Easy-grip ergonomic design",
+      "Skin-friendly, pet-safe materials",
+    ],
+    benefits: [
+      "Faster, calmer bath sessions",
+      "Soothes skin & stimulates circulation",
+      "Removes loose fur during bathing",
+      "Easy to rinse and store",
+    ],
+    howToUse: [
+      "Fill the dispenser chamber with your pet's shampoo.",
+      "Press gently while brushing to release shampoo through the bristles.",
+      "Massage along the coat and rinse thoroughly with water.",
+    ],
+    suitableFor: "Cats and dogs of all coat types.",
+    specs: [
+      { label: "Material", value: "Food-grade silicone + ABS body" },
+      { label: "Dispenser capacity", value: "~60 ml" },
+      { label: "Use", value: "Wet or dry grooming" },
+      { label: "Cleaning", value: "Rinse with water after each use" },
+      { label: "In the box", value: "Bathing Brush + Silicone Massage Pad" },
+    ],
+    faqs: [
+      { q: "Can I use any shampoo?", a: "Yes — works best with liquid pet shampoos. Dilute very thick ones with a little water." },
+      { q: "Is it safe on sensitive skin?", a: "Yes — the silicone bristles are soft and skin-friendly." },
+    ],
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/l7bq923b_122.jpg",
+    amazonUrl: "https://www.amazon.in/dp/B0H6G2GVM4",
+  },
 ];
 
 export const REVIEWS = [

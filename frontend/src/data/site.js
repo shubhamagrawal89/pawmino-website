@@ -9,7 +9,7 @@ export const BRAND = {
   logo: "https://customer-assets.emergentagent.com/job_3b5ce8b8-53e4-4f4b-96de-de643351eb19/artifacts/oizp3sw6_Pawmino%20Logo.png",
   social: {
     instagram: "https://instagram.com/pawminoindia",
-    facebook: "https://www.facebook.com/search/top?q=Pawmino%20Pet%20Toys%20%26%20Accessories%20India",
+    facebook: "https://www.facebook.com/profile.php?id=61591475180305",
     youtube: "https://youtube.com/@pawmino",
   },
   location: {

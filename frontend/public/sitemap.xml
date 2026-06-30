@@ -61,41 +61,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://pawmino.in/blog</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pawmino.in/blog/how-to-reduce-pet-shedding</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://pawmino.in/blog/cat-grooming-tips</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://pawmino.in/blog/dog-grooming-guide</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://pawmino.in/blog/interactive-toys-indoor-pets</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://pawmino.in/blog/choosing-the-right-brush</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://pawmino.in/blog/pet-care-essentials</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pawmino.in/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

@@ -18,17 +18,6 @@ const About = () => {
         </div>
       </section>
 
-      <section className="px-6 md:px-12 py-16">
-        <div className="max-w-6xl mx-auto rounded-[2.5rem] overflow-hidden aspect-[16/9] md:aspect-[21/9]">
-          <img
-            src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?crop=entropy&cs=srgb&fm=jpg&q=85&w=2000"
-            alt="Pets and pet parents enjoying life with Pawmino"
-            className="w-full h-full object-cover"
-            loading="lazy"
-          />
-        </div>
-      </section>
-
       <section className="px-6 md:px-12 py-16 md:py-24">
         <div className="max-w-4xl mx-auto space-y-8 text-lg text-[#1F3D2F]/80 leading-relaxed">
           <p>
@@ -44,8 +33,8 @@ const About = () => {
           </p>
           <p>
             We&apos;re proudly building Pawmino as a modern Indian D2C brand, partnering with Amazon
-            India to bring premium pet care within reach of every
-            home that loves their pet a little extra.
+            India to bring premium pet care within reach of every home that loves their pet a
+            little extra.
           </p>
         </div>
       </section>
@@ -77,7 +66,7 @@ const About = () => {
         </div>
       </section>
 
-      <section className="px-6 md:px-12 pb-24">
+      <section className="px-6 md:px-12 py-24">
         <div className="max-w-7xl mx-auto bg-[#1F3D2F] text-[#FAF5EC] rounded-[2.5rem] px-8 md:px-16 py-16 text-center">
           <h2 className="font-heading text-4xl md:text-5xl font-light tracking-tight">
             Become a Pawmino home.

@@ -1,0 +1,76 @@
+{
+  "theme": "Light",
+  "archetype": "Organic & Earthy / Premium D2C",
+  "colors": {
+    "primary": "#1F3D2F",
+    "secondary": "#E07A3C",
+    "background": "#FAF5EC",
+    "accent": "#E8DFCB",
+    "text_main": "#1F3D2F",
+    "text_muted": "#4A5D53",
+    "border": "#E8DFCB"
+  },
+  "typography": {
+    "headings": "Outfit",
+    "body": "DM Sans",
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl tracking-tight font-light",
+      "h2": "text-3xl sm:text-4xl tracking-tight",
+      "h3": "text-xl sm:text-2xl",
+      "body": "text-base leading-relaxed"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "py-24 px-6 md:px-12 max-w-7xl mx-auto",
+    "card_radius": "rounded-3xl",
+    "button_radius": "rounded-full",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)]",
+    "white_space": "Generous. Use gap-8 to gap-16 between sections and elements.",
+    "alignment": "Optical alignment over geometrical. Left-align dense text, center-align hero text if balanced."
+  },
+  "motion": {
+    "animations": "Micro animations only. Fade In, Hover Effects, Smooth Scrolling. NO flashy effects.",
+    "hover_states": "-translate-y-1 transition-transform duration-300 ease-out",
+    "libraries": "framer-motion for simple fade/slide-ups, lenis for smooth scrolling."
+  },
+  "components": {
+    "header": "Sticky glassmorphism header. backdrop-blur-xl bg-[#FAF5EC]/80. border-b border-[#E8DFCB]/50. z-50.",
+    "hero": "Cinematic minimal hero. Large image taking up significant space but not full bleed (rounded-3xl like Apple's recent designs). Max overlay opacity bg-black/20.",
+    "cards": "Soft beige (#E8DFCB) or pure white background with soft shadow. rounded-3xl. Lots of internal padding (p-8).",
+    "buttons": "Primary: bg-[#1F3D2F] text-[#FAF5EC] hover:bg-[#1F3D2F]/90. Secondary: bg-[#E07A3C] text-white hover:bg-[#E07A3C]/90. Accent/Outline: border border-[#1F3D2F] text-[#1F3D2F] hover:bg-[#1F3D2F]/5. All rounded-full.",
+    "badges": "Marketplace badges for Amazon, Flipkart, etc. Subtle pill-shaped (rounded-full) with brand icons.",
+    "accordions": "Clean, unboxed accordions for FAQs with a subtle bottom border."
+  },
+  "sections_to_build": [
+    "Sticky Header (Logo, Home, Products, About, Why Pawmino, FAQs, Contact + mobile hamburger)",
+    "Hero (Headline: 'Premium Pet Care, Designed with Love.', Subhead: 'Innovative grooming and play accessories for happier pets and happier pet parents.', 3 CTAs, Lifestyle images)",
+    "Why Pawmino (5 feature cards with icons: Premium Quality, Pet Safe Materials, Designed for Cats & Dogs, Thoughtfully Designed, Trusted by Pet Parents)",
+    "Shop by Category (Pet Grooming, Pet Toys)",
+    "Featured Products (Image, name, desc, features, 'Buy on Amazon'/'Buy on Flipkart' buttons)",
+    "Product Detail Pages (Gallery with zoom, benefits, features, how to use, suitable for, FAQs, Amazon/Flipkart buttons)",
+    "About Pawmino (Storytelling section)",
+    "Available On (Amazon, Flipkart badges - live; Blinkit, Swiggy Instamart - coming soon)",
+    "Customer Reviews (Elegant review cards - placeholder reviews)",
+    "Pet Care Blog (4-6 articles)",
+    "FAQ (Accordion)",
+    "Contact Page (Minimal form, socials, Maps placeholder)",
+    "Footer (Logo, Quick Links, Policies, Social Icons, Copyright)"
+  ],
+  "media": {
+    "logo_url": "https://customer-assets.emergentagent.com/job_3b5ce8b8-53e4-4f4b-96de-de643351eb19/artifacts/oizp3sw6_Pawmino%20Logo.png",
+    "images": {
+      "hero_lifestyle": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwyfHxoYXBweSUyMGRvZyUyMGFuZCUyMGNhdCUyMGxpZmVzdHlsZXxlbnwwfHx8fDE3ODI4MDMzMzd8MA&ixlib=rb-4.1.0&q=85",
+      "grooming_category": "https://images.unsplash.com/photo-1626897844961-c15509dde465?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwcGV0JTIwZ3Jvb21pbmclMjBicnVzaCUyMG9uJTIwd2hpdGUlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc4MjgwMzMzNnww&ixlib=rb-4.1.0&q=85",
+      "toys_category": "https://images.unsplash.com/photo-1549297161-14f79605a74c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBwZXQlMjB0b3lzJTIwbGlmZXN0eWxlfGVufDB8fHx8MTc4MjgwMzMzNnww&ixlib=rb-4.1.0&q=85",
+      "about_story": "https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGRvZyUyMGFuZCUyMGNhdCUyMGxpZmVzdHlsZXxlbnwwfHx8fDE3ODI4MDMzMzd8MA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Clean, minimal, 1.5px stroke width."
+  },
+  "testing": {
+    "data_testid_requirement": "All interactive and key informational elements MUST include a data-testid attribute (kebab-case, role-based)."
+  },
+  "instructions_to_main_agent": "Build a premium, responsive marketing site for PAWMINO using React, Tailwind CSS, and Shadcn UI components. Strictly follow the color palette provided (Deep Forest Green, Warm Orange, Warm White, Soft Beige). Implement generous whitespace, soft shadows, and rounded cards (Apple/Dyson aesthetic). Keep animations minimal and elegant (fade-ins, subtle hovers). Do NOT include e-commerce functionality (no cart, no prices); use 'Buy on Amazon/Flipkart' CTAs instead. Use the provided media URLs. Ensure all interactive elements have data-testid attributes. The layout must feel editorial, warm, and highly trustworthy. No purple, no trendy gradients, no AI-slop patterns."
+}

@@ -196,13 +196,13 @@ const Home = () => {
             </Link>
           </div>
 
-          <div className="mt-12 grid md:grid-cols-2 gap-6">
+          <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {CATEGORIES.map((cat) => (
               <Link
                 key={cat.slug}
                 to="/products"
                 data-testid={`category-card-${cat.slug}`}
-                className="group relative overflow-hidden rounded-3xl aspect-[5/4] bg-[#E8DFCB] soft-shadow-hover"
+                className="group relative overflow-hidden rounded-3xl aspect-[5/4] bg-gradient-to-br from-[#F1E9D6] to-[#E8DFCB] soft-shadow-hover"
               >
                 <img
                   src={cat.image}
@@ -210,11 +210,11 @@ const Home = () => {
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1F3D2F]/80 via-[#1F3D2F]/10 to-transparent" />
-                <div className="absolute bottom-0 left-0 right-0 p-8 text-[#FAF5EC]">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#1F3D2F]/90 via-[#1F3D2F]/40 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-7 text-[#FAF5EC]">
                   <p className="text-xs uppercase tracking-[0.25em] text-[#FAF5EC]/80">Collection</p>
-                  <h3 className="mt-2 font-heading text-3xl">{cat.name}</h3>
-                  <p className="mt-1 text-[#FAF5EC]/85">{cat.blurb}</p>
+                  <h3 className="mt-2 font-heading text-2xl">{cat.name}</h3>
+                  <p className="mt-1 text-[#FAF5EC]/85 text-sm">{cat.blurb}</p>
                   <span className="mt-4 inline-flex items-center gap-2 text-sm font-medium">
                     Explore <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
                   </span>

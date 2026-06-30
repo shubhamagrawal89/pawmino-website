@@ -73,13 +73,13 @@ export const CATEGORIES = [
     slug: "pet-grooming",
     name: "Pet Grooming",
     blurb: "Salon-grade care, at home.",
-    image: "https://images.unsplash.com/photo-1626897844961-c15509dde465?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600",
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/banun1os_1.jpg",
   },
   {
     slug: "pet-toys",
     name: "Pet Toys",
     blurb: "Play that stimulates and soothes.",
-    image: "https://images.unsplash.com/photo-1549297161-14f79605a74c?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600",
+    image: "https://customer-assets.emergentagent.com/job_paw-luxury-1/artifacts/n0gu9kw5_op1.jpg",
   },
   {
     slug: "combos",

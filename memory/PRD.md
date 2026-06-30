@@ -45,17 +45,14 @@ World-class premium responsive website for pet accessories brand PAWMINO. Inspir
 - ✅ Available On marketplace badges + Customer review cards + Dark green premium footer
 - ✅ SEO meta, OG tags, JSON-LD Organization schema, all data-testid attributes
 
-### Iteration 2 — Polish pass (per user feedback)
-- ✅ **Hero rebuilt product-first**: 3 product frames in asymmetric grid + small lifestyle accent + floating "Premium quality" pill (products as hero, pets as support)
-- ✅ **Featured Products moved directly below Hero** (5-second comprehension)
-- ✅ **Trust section now has 6 cards** (added "Everyday Comfort")
-- ✅ **Product cards redesigned**: square aspect-ratio image area, less empty space, premium hover lift, category pill + arrow overlay
-- ✅ **Real Amazon/Flipkart/Blinkit/Swiggy SVG brand marks** via `BrandMarks.jsx`
-- ✅ **CTA copy updated**: header "Shop Now" → "Explore Products"; hero/CTA "Buy on…" → "Shop on…"; product cards remain "Buy on…"
-- ✅ **Product Detail expanded**: 6-row Specifications table, dedicated marketplace CTA block, Related Products section
-- ✅ **Premium AvailableOn cards** with per-brand background colors and SVG logos
-- ✅ **Footer improved**: separate "Shop On" column with Amazon/Flipkart marks + Privacy/Terms/Returns
-- ✅ **Scroll-reveal micro-animation** via IntersectionObserver hook (Layout-wide)
+### Iteration 3 — Content + Assets pass
+- ✅ **Real product images** wired in for all 5 products (Steam Brush, Slicker Brush, Rolling Ball, Play & Groom Combo, Smart Pet Care Combo)
+- ✅ **2 new products added** under new "Pet Care Combos" category (Play & Groom Combo + Smart Pet Care Combo)
+- ✅ **Per-product Amazon URLs** wired (`product.amazonUrl`) — every Buy on Amazon button now goes to the actual product listing
+- ✅ Hero & general CTAs point to brand search URLs (`amazon.in/s?k=pawmino`, `flipkart.com/search?q=pawmino`)
+- ✅ **Real Google Maps embed** in Contact (Axis Pennmark, Bengaluru) + "Open in Maps" link
+- ✅ **sitemap.xml** with 18 URLs (all routes including new combo products) + **robots.txt**
+- ✅ Testing agent: 100% pass on iteration 3
 
 ## Backlog / Next Action Items (P0 → P2)
 - **P0:** Replace `#` placeholders in `/app/frontend/src/data/site.js` (`MARKETPLACES.amazon`, `MARKETPLACES.flipkart`) with real product listing URLs once available.
